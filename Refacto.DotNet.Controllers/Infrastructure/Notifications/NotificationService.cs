@@ -1,4 +1,6 @@
-﻿namespace Refacto.DotNet.Controllers.Services.Impl
+﻿using Refacto.DotNet.Controllers.Application.Interfaces;
+
+namespace Refacto.DotNet.Controllers.Infrastructure.Notifications
 {
     // WARN: Should not be changed during the exercise
     public class NotificationService : INotificationService
